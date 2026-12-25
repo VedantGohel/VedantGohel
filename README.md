@@ -61,5 +61,5 @@ Certified in Generative AI and Machine Learning by IIT Indore (Drishti CPS), and
 
 <p><picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
-<img src="assets/timeline-light.svg" width="100%" alt="Timeline: diploma 2020 to 2023, B.E. 2023 to 2026, internships at Tech Cryptors in 2022, InternsElite in 2024 and WP InfoTech in 2026, and freelance work since August 2026">
+<img src="assets/timeline-light.svg" width="100%" alt="Timeline: diploma 2020 to 2023, B.E. 2023 to 2026, internships at Tech Cryptors in 2022, InternsElite in 2024 and WP InfoTech in 2026">
 </picture></p>
